@@ -1109,6 +1109,7 @@ form p label {
     }
 }
 
+#menu { z-index:1; }
 #menu>p.jsonly { margin-top:-1.2em; }
 #menu>p.jsonly::first-line { font-size:.6em; color:var(--color-text-muted); }
 #menu ul li.hidden { display: none !important; }
@@ -1131,3 +1132,5 @@ form p label {
     background: var(--color-highlight);
     color:var(--color-link-hover);
 }
+
+@media not all and (max-width: 800px) { th.sticky, td.sticky { left: var(--ui-sidebar-width); }}
